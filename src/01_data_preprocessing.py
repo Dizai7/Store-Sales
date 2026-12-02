@@ -3,7 +3,7 @@
 # **Prepared by:** Elham Ahmed Mohamed
 #
 # Week 1 deliverable: *cleaned dataset ready for analysis* + *data preprocessing notebook*.
-# Every step is logged so we can explain it in the discussion. The same steps are available as a
+# Every step is logged so the whole process is documented. The same steps are available as a
 # Power Query script in `powerbi/PowerQuery_cleaning.m` (the project tool is Power BI).
 # %%
 import sys, pandas as pd
