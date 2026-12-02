@@ -1,0 +1,11 @@
+// DAX measures for the Store Sales dashboard. Prepared by Salma Mohamed El-Sayed Hamed.
+// Table name assumed: 'Sales' (load data/processed/superstore_enriched.csv). Mark 'Order Date' as a date column.
+Total Sales       = SUM ( Sales[Sales] )
+Total Orders      = DISTINCTCOUNT ( Sales[Order ID] )
+Total Customers   = DISTINCTCOUNT ( Sales[Customer ID] )
+Avg Order Value   = DIVIDE ( [Total Sales], [Total Orders] )
+Avg Shipping Days = AVERAGE ( Sales[Shipping Days] )
+Sales LY          = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( Sales[Order Date] ) )
+YoY Growth %      = DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
+Sales % of Total  = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALL ( Sales ) ) )
+Repeat Customers %= DIVIDE ( COUNTROWS ( FILTER ( VALUES ( Sales[Customer ID] ), CALCULATE ( DISTINCTCOUNT ( Sales[Order ID] ) ) > 1 ) ), [Total Customers] )

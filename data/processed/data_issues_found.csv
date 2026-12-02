@@ -1,0 +1,9 @@
+Issue,Column(s),Rows / items affected,Comment
+Missing Postal Code,Postal Code,11,"All 11 rows are Burlington, Vermont"
+Exact duplicate rows (ignoring Row ID),all,1,Same order line recorded twice
+Postal Code stored as decimal number,Postal Code,9789,Leading zeros lost (e.g. 5401 instead of 05401)
+Dates stored as text (dd/mm/yyyy),"Order Date, Ship Date",19600,Cannot sort/filter by time until converted
+Product Name with double / non-breaking spaces,Product Name,251,Hidden spaces break grouping and matching
+Sales with more than 2 decimals,Sales,3931,Currency should have 2 decimals
+Product ID mapped to several names,Product ID,32,"Known data-source quirk - documented, not changed"
+Constant column,Country,1,"Only 'United States' - kept, no analysis value"

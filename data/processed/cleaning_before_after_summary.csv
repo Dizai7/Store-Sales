@@ -1,0 +1,8 @@
+Metric,Before,After
+Rows,9800,9799
+Columns,18,18
+Missing cells,11,0
+Duplicate rows,1,0
+Postal Code type,float64,text (5 digits)
+Order Date type,str,datetime
+Total Sales,"2,261,536.78","2,261,255.18"

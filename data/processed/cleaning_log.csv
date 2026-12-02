@@ -1,0 +1,9 @@
+Issue,Column,Rows affected,Action
+Missing Postal Code,Postal Code,11,"Filled with 05401 (Burlington, VT)"
+Duplicate rows,all,1,Removed (kept first)
+Postal Code stored as number,Postal Code,9799,Converted to 5-digit text
+Dates stored as text,"Order Date, Ship Date",19598,Converted to datetime (dd/mm/yyyy parsed)
+Extra spaces in text,Product Name,251,Replaced non-breaking/double spaces with one normal space
+Sales with >2 decimals,Sales,3930,Rounded to 2 decimals
+Sales outliers (IQR rule),Sales,1145,Kept - valid big orders; flagged later as 'Is Outlier'
+Product ID with several names,Product ID,32,Kept - documented limitation

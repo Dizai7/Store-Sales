@@ -1,0 +1,13 @@
+New column,Meaning
+Order Year,Year of the order
+Order Quarter,Quarter (Q1-Q4)
+Order Month,Month number
+Month Name,Month short name
+Year-Month,Year-Month key for trends
+Order Weekday,Day of week of the order
+Shipping Days,Days between order and shipping
+Delivery Speed,Delivery speed group
+Order Sales,Total sales of the whole order
+Items In Order,Number of lines in the order
+Sales Tier,Size group of the line
+Is Outlier,Flag: unusually large sale
