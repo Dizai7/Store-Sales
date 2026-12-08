@@ -39,6 +39,9 @@ Order Year, Order Quarter, Order Month, Month Name, Year-Month, Order Weekday, S
 ![before](images/before_enrichment.png)
 ![after](images/after_enrichment.png)
 
+## Project roadmap (one-slide summary)
+![roadmap](reports/Store_Sales_Roadmap.png)
+
 ## Key findings
 * Sales grew from $480K (2015) to $722K (2018), +51% in 3 years; 2018 grew 20.3% over 2017.
 * Strong seasonality: top months are Nov, Dec, Sep; the weakest is Feb. Q4 alone brings 39% of yearly sales.
